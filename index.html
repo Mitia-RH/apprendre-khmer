@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sousdeï · Apprendre le khmer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#1c3442;font:16px/1.5 system-ui,sans-serif}
+header{background:white;border-bottom:1px solid #e6e5df}header>div,main{width:min(1090px,92%);margin:auto}header>div,nav,button,.bar,label,article,.line,.brand{display:flex;align-items:center}header>div,.bar,.line{justify-content:space-between}header>div{height:80px}.brand{font:bold 31px Georgia;letter-spacing:-1px;gap:10px}.brand svg{width:44px;height:44px;color:#c25338}
+button,a,input,select{font:inherit;color:inherit}button,select{cursor:pointer;background:none;border:0}button,a{gap:9px;justify-content:center;font-size:15px;font-weight:600;min-height:44px;padding:0 15px;border-radius:12px}button:hover,select:hover{background:#eeeae2}svg{width:21px;height:21px;flex:none}nav{gap:8px}nav button.on,aside .on{background:#fae6da;color:#a33d21}main{padding:30px 0 64px}.hero{background:#ffead2;position:relative;overflow:hidden;border-radius:24px;padding:31px 40px;isolation:isolate}.art{height:100%;max-width:65%;width:auto;position:absolute;right:0;top:0;z-index:-1}
+small{display:flex;gap:9px;align-items:center;text-transform:uppercase;letter-spacing:1.6px;font-size:12px;font-weight:750;color:#9e4229}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.7px}h1{font-size:clamp(29px,4vw,44px);line-height:1.12;margin:18px 0 6px}.hero h1{max-width:54%}.hero b{font-size:23px;color:#ab432b}.hero span{display:inline-block;margin-left:14px;font-size:18px}.actions{display:flex;gap:9px;margin-top:20px}.primary,a{background:#203d49;color:white;display:inline-flex;align-items:center;text-decoration:none}.primary:hover,a:hover{background:#335966}.actions button+button{border:1px solid #ceab90;border-radius:50%;width:44px}
+.bar{margin:30px 0 18px;gap:12px}h2{font-size:31px;margin:0}label,select{border:1px solid #dfded7;background:white;border-radius:13px;padding:0 14px;gap:10px;height:46px;color:#556670}input{width:100%;border:0;outline:none;min-width:0}label:focus-within{outline:2px solid teal}.grid{display:grid;grid-template-columns:245px 1fr;gap:28px}aside button{width:100%;justify-content:start;padding:0 14px;gap:13px;min-height:47px;margin-bottom:4px}aside svg{color:#58717b}aside .on svg{color:inherit}.panel{background:white;border-radius:18px;border:1px solid #e6e3db;box-shadow:0 3px 8px #2e261205;overflow:hidden}.line{padding:12px 22px}.line strong{font-size:18px}.line span{color:#62727b;font-size:14px}.line button{color:#a84428;padding:0 6px;font-size:14px}
+article{border-top:1px solid #edece7;padding:17px 20px;gap:12px}article>strong{flex:1;font-size:17px}article>div{flex:1.25}article b{display:block;color:#b2472a;font-size:20px}article span{color:#61717a;font-size:16px}article button{padding:0;width:44px;border-radius:50%;color:#60727d}.play{background:#eef3f2;color:#255561}.saved{color:#ba4529}.saved svg{fill:currentColor}select{display:none}.center{text-align:center;padding:36px 16px}.center button{margin:14px auto}.quiz{max-width:670px;margin:32px auto;text-align:center;padding:30px}.quiz select{display:block;margin:auto;max-width:100%}.quiz button{margin:12px auto;width:100%;border:1px solid #dedcd5;min-height:54px;font-size:18px}.good{color:#175443;background:#d6f3e7}.bad{color:#8f2f25;background:#fbe2d9}dialog{border:none;border-radius:20px;color:inherit;padding:28px;width:min(440px,93%)}dialog::backdrop{background:#14293677}
+@media(max-width:980px){.art{right:-20px}.grid{grid-template-columns:205px 1fr;gap:12px}.hero{padding-left:24px}.hero b,.hero span{display:block;margin:0}.hero .art{height:70%;top:auto;bottom:0;mask-image:linear-gradient(transparent,black 16%)}}
+@media(max-width:790px){header>div{height:auto;flex-direction:column;padding:10px 0;gap:9px}nav{gap:2px}nav button{padding:0 10px;font-size:14px;gap:5px}.brand{font-size:25px}.brand svg{width:34px;height:34px}main{padding-top:16px}.hero{padding:22px 18px 110px}.hero .art{max-width:none;height:160px;right:0;mask-image:linear-gradient(transparent,black 24%)}.hero h1{max-width:none}.hero b{font-size:20px}.actions{margin-top:10px}.grid{display:block}aside{display:none}select{display:block;width:100%;margin-bottom:14px}.bar{display:block;margin:20px 0 12px}.bar label{margin-top:12px}.line{padding:8px 12px}.line strong{font-size:15px}.line button{font-size:13px}.line span{display:none}article{display:grid;grid-template-columns:1fr 44px 44px;gap:2px;padding:14px}article>div{grid-column:1}article button{grid-row:1/3;grid-column:2}article button:last-child{grid-column:3}h2{font-size:26px}article b{font-size:18px}}
+@media(max-width:390px){nav button{padding:0 7px;font-size:13px}.hero .art{height:130px}.line button svg{display:none}}
+</style>
+<header><div><div class="brand"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M24 39Q8 23 24 4Q40 23 24 39ZM24 39Q5 36 6 13Q23 19 24 39Q25 19 42 13Q43 36 24 39ZM7 26L2 25Q6 42 24 39Q42 42 46 25L41 26M14 44H34"/></svg>Sousdeï</div><nav></nav></div></header>
+<main><section class="hero"><svg class="art" preserveAspectRatio="xMaxYMax slice" viewBox="0 0 640 260" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffe8cb"/><stop offset=".69" stop-color="#ffc29a"/><stop offset="1" stop-color="#ffdfae"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#ffead2"/><stop offset=".45" stop-color="#ffead2" stop-opacity="0"/></linearGradient>
+<g id="tower">
+<path d="M-39 0v-19h5v-18l-5-4 9-5v-9l-3-4 8-3-2-12 6-2-2-12 6-2-1-11 5-2 2-10 5-5 6-19 6 19 5 5 2 10 5 2-1 11 6 2-2 12 6 2-2 12 8 3-3 4v9l9 5-5 4v18h5V0"/>
+<path fill="#ffb987" opacity=".42" d="M0-130l-5 24-5 10 2 5-6 7 3 6-8 9 6 6-9 10 5 4-10 10v27h-4v-28l-3-1 9-7-2-7 6-6-2-11 6-3-2-11 6-3-1-10 5-3z"/>
+<path fill="#193949" d="M-9 0v-31L0-44l9 13V0M-21-46l21-10 21 10-21-5zM-15-64l15-8 15 8-15-4z"/>
+</g>
+<g id="tree"><path d="M-4 0Q5-60 0-127Q10-69 4 0"/>
+<g transform="translate(0 -121)"><path id="leaf" d="M0 0Q-25-38-48-8l13-5-5 5 12-6-3 5 10-4-1 4Q-7-8 0 0"/>
+<use href="#leaf" transform="rotate(42) scale(.8)"/><use href="#leaf" transform="rotate(78) scale(.78)"/><use href="#leaf" transform="rotate(-38)"/><use href="#leaf" transform="rotate(-76) scale(.74)"/><use href="#leaf" transform="scale(-1 1)"/><use href="#leaf" transform="scale(-1 1) rotate(45)"/><use href="#leaf" transform="scale(-1 1) rotate(-35)"/><use href="#leaf" transform="scale(-1 1) rotate(-77) scale(.68)"/></g></g>
+<g id="temple" fill="#365465"><use href="#tower" transform="translate(318 188) scale(.7)"/><use href="#tower" transform="translate(470 188) scale(.7)"/><use href="#tower" transform="translate(394 181) scale(1.05)"/>
+<path d="M182 201v-24l20-15h66l13-13 12 13h68l33-30 33 30h80l12-13 13 13h60l15 15v24"/>
+<path fill="#203d50" d="M180 199v-22h77l24-20 23 20h50l40-39 40 39h60l25-20 21 20h63v22"/>
+<path stroke="#fcb687" stroke-width="5" stroke-dasharray="4 9" d="M195 187H350M443 187H590"/>
+<path fill="#ffc48e" d="M386 198v-28l8-10 8 10v28"/>
+</g>
+</defs>
+<path fill="url(#sky)" d="M0 0H640V260H0z"/>
+<circle cx="320" cy="111" r="67" fill="#fff5c9"/>
+<path fill="#fff1d5" d="M44 98h233l-71-5-16-5-42 5zM421 68h184l-58-4-23-6-31 6zM255 123h132l-47-5z"/>
+<path fill="#d99178" d="M0 171Q75 146 160 161T315 165L640 125V211H0"/>
+<g fill="#947174"><use href="#tree" transform="translate(194 193) scale(.49)"/><use href="#tree" transform="translate(169 194) scale(.36)"/><use href="#tree" transform="translate(508 176) scale(.63)"/></g>
+<use href="#temple"/><use href="#temple" transform="translate(0 336) scale(1 -.69)" opacity=".32"/>
+<path fill="#274653" d="M0 201q40-43 91-25 16-21 49 0 19-9 31 5 43-9 77 13H485q21-24 47-18 25-42 108-34v62z"/>
+<g fill="#153846"><use href="#tree" transform="translate(575 202) scale(1.14)"/><use href="#tree" transform="translate(619 192) rotate(6) scale(.83)"/><use href="#tree" transform="translate(145 201) rotate(-7) scale(.73)"/>
+<path d="M640 161Q591 131 560 192L444 205H640M640 210q-73-9-112 21l-97 29h209M0 211l262-8-130-9H0"/>
+</g>
+<path stroke="#fff1c8" stroke-width="3" d="M161 213h136m23 0h79m32 5h83m-298 10h129m20 9h56m-178 8h79"/>
+<path fill="none" stroke="#674c49" stroke-width="2" d="M222 63q6-2 10 3 3-7 10-8m3-17q6 0 9 4 3-7 10-7m8 31q4-1 7 3 1-4 6-6"/>
+<path fill="url(#fade)" d="M0 0H640V260H0z"/>
+</svg>
+
+<small id="daily"></small><h1></h1><div id="reading"></div><div class="actions"></div></section>
+<section id="book"><div class="bar"><h2></h2><label><input type="search" placeholder="Rechercher un mot…" aria-label="Rechercher"></label></div>
+<div class="grid"><aside></aside><div><select aria-label="Thème"></select><div class="panel" id="list"></div></div></div></section>
+<section id="test" class="quiz panel" hidden></section>
+</main><dialog><div id="message"></div><button class="primary" onclick="this.parentNode.close()">Fermer</button></dialog>
+<script>
+const data=`Salutations
+Bonjour|Souos-deï|សួស្តី
+Bonjour (formel)|Tchoum-riép souor|ជម្រាបសួរ
+Comment ça va ?|Sok sa-baï té ?|សុខសប្បាយទេ?
+Je vais bien|Knhom sok sa-baï|ខ្ញុំសុខសប្បាយ
+Merci|Or-koun|អរគុណ
+Merci beaucoup|Or-koun tchra-eun|អរគុណច្រើន
+Au revoir|Lia ha-euy|លាហើយ
+À demain|Tchoup knia thngaï sa-èk|ជួបគ្នាថ្ងៃស្អែក
+Bonne nuit|Réa-treï souos-deï|រាត្រីសួស្តី
+Enchanté|Rik-réay da-èl bane skôal|រីករាយដែលបានស្គាល់
+
+Au quotidien
+Oui (dit par un homme)|Baat|បាទ
+Oui (dit par une femme)|Tchaas|ចាស
+Non|Té|ទេ
+S’il vous plaît|Saum|សូម
+Pardon|Som-toh|សុំទោស
+Ce n’est rien|Meun eï té|មិនអីទេ
+Je m’appelle…|Knhom tchmouoh…|ខ្ញុំឈ្មោះ…
+Comment vous appelez-vous ?|Néak tchmouoh eï ?|អ្នកឈ្មោះអី?
+Je ne comprends pas|Knhom meun yol té|ខ្ញុំមិនយល់ទេ
+Parlez lentement, s’il vous plaît|Saum ni-yéay yeut yeut|សូមនិយាយយឺតៗ
+
+À table
+Eau|Teuk|ទឹក
+Riz cuit|Baï|បាយ
+Café|Ka-fé|កាហ្វេ
+Thé|Taè|តែ
+Poisson|Treï|ត្រី
+Poulet|Satch moane|សាច់មាន់
+Légumes|Ban-laè|បន្លែ
+Délicieux|Tch-ngagn|ឆ្ងាញ់
+Pas épicé|Meun heul té|មិនហឹរទេ
+J’ai faim|Knhom khliane baï|ខ្ញុំឃ្លានបាយ
+
+Au marché
+Marché|Phsa|ផ្សារ
+Combien ça coûte ?|Thlaï pon-maane ?|ថ្លៃប៉ុន្មាន?
+Trop cher|Thlaï pék|ថ្លៃពេក
+Bon marché|Thaok|ថោក
+Argent|Louy|លុយ
+Acheter|Tign|ទិញ
+Vendre|Louok|លក់
+Celui-ci|A-nih|អានេះ
+Mangue|Svaï|ស្វាយ
+Banane|Tchék|ចេក
+
+Se déplacer
+Où sont les toilettes ?|Bantop teuk neuv è-na ?|បន្ទប់ទឹកនៅឯណា?
+À gauche|Khâng tchvéng|ខាងឆ្វេង
+À droite|Khâng sdam|ខាងស្តាំ
+Tout droit|Teuv trang|ទៅត្រង់
+Ici|Ti-nih|ទីនេះ
+Là-bas|Ti-nouh|ទីនោះ
+Arrêtez-vous ici|Tchop ti-nih|ឈប់ទីនេះ
+Hôtel|San-tha-kia|សណ្ឋាគារ
+Voiture|Lane|ឡាន
+Route|Phleuv|ផ្លូវ
+
+Les nombres
+Un|Mouoy|មួយ
+Deux|Pi|ពីរ
+Trois|Beï|បី
+Quatre|Bouon|បួន
+Cinq|Pram|ប្រាំ
+Six|Pram-mouoy|ប្រាំមួយ
+Sept|Pram-pi|ប្រាំពីរ
+Huit|Pram-beï|ប្រាំបី
+Neuf|Pram-bouon|ប្រាំបួន
+Dix|Dop|ដប់
+Cent|Mouoy roy|មួយរយ
+Mille|Mouoy poane|មួយពាន់
+
+La famille
+Famille|Krouo-sa|គ្រួសារ
+Maman|Maè|ម៉ែ
+Papa|Pa|ប៉ា
+Grand-mère|Yéay|យាយ
+Grand-père|Ta|តា
+Grand frère|Bang proh|បងប្រុស
+Grande sœur|Bang sreï|បងស្រី
+Petit frère|Pa-oun proh|ប្អូនប្រុស
+Petite sœur|Pa-oun sreï|ប្អូនស្រី
+Enfant|Kaune|កូន
+
+Le temps
+Aujourd’hui|Thngaï nih|ថ្ងៃនេះ
+Demain|Thngaï sa-èk|ថ្ងៃស្អែក
+Hier|Me-seul-mégn|ម្សិលមិញ
+Maintenant|È-leuv|ឥឡូវ
+Matin|Preuk|ព្រឹក
+Midi|Thngaï trang|ថ្ងៃត្រង់
+Soir|Lngéatch|ល្ងាច
+Nuit|Youp|យប់
+Jour|Thngaï|ថ្ងៃ
+Année|Tchnam|ឆ្នាំ
+`.trim().split('\n\n').map(g=>g.split('\n'))
+const topics=data.map(g=>g.shift()), words=data.flatMap((g,t)=>g.map(row=>({t,v:row.split('|')})))
+const paths=[
+'M12 6Q6 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
+'M6 3h12v18l-6-4-6 4Z',
+'M7 3h10v4H7zM7 5H4v17h16V5h-3M8 14l3 3 5-6',
+'M3 4h18v13H9l-6 4ZM7 9h10M7 13h6',
+'M3 11l9-8 9 8M5 10v11h14V10M10 21v-7h4v7',
+'M4 3v6q3 5 6 0V3M7 3v18M19 21V3q-6 3-5 11h5',
+'M4 8h16l1 13H3ZM8 10V6a4 4 0 0 1 8 0v4',
+'M12 22S4 14 4 9a8 8 0 0 1 16 0q0 5-8 13ZM9 9a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
+'M10 3L6 21M18 3l-4 18M4 9h17M3 15h17',
+'M4 8a4 4 0 1 0 8 0a4 4 0 1 0-8 0M2 21q0-6 6-6t6 6M16 5q6 3 0 7M17 15q5 1 5 6',
+'M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0M12 6v6l4 2',
+'M2 9h4l6-5v16l-6-5H2ZM16 8q4 4 0 8M19 5q6 7 0 14',
+'M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0M15 15l6 6',
+'M2 18h20M6 15a6 6 0 0 1 12 0M12 2v3M3 6l3 3M21 6l-3 3M6 22h12',
+'M3 12h1m4-6v12m4-15v18m4-15v12m4-7v2']
+const icon=i=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[i]+'"/></svg>'
+const $=s=>document.querySelector(s), input=$('input'), menu=$('select'), quiz=$('#test')
+let mode=0,topic=0,favs=new Set()
+try{favs=new Set(JSON.parse(localStorage.sousdei||'[]'))}catch{}
+const today=new Date(),day=[5,2,7,20,27,22,31,29,30,4,8,24][Math.floor(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/86400000)%12]
+function saveBtn(i){
+ const active=favs.has(words[i].v[2])
+ return '<button class="'+(active?'saved':'')+'" aria-pressed="'+active+'" aria-label="Favori · '+words[i].v[0]+'" onclick="save('+i+')">'+icon(1)+'</button>'
+}
+function save(i){
+ let k=words[i].v[2]
+ favs.has(k)?favs.delete(k):favs.add(k)
+ try{localStorage.sousdei=JSON.stringify([...favs])}catch{}
+ render()
+}
+function sound(i,full=false){return '<button class="'+(full?'primary':'play')+'" aria-label="Écouter · '+words[i].v[0]+'" onclick="play('+i+')">'+icon(11)+(full?'Écouter':'')+'</button>'}
+function modal(html){$('#message').innerHTML=html;if(!$('dialog').open)$('dialog').showModal()}
+const synth=window.speechSynthesis
+synth?.getVoices()
+function play(i){
+ const [,p,k]=words[i].v
+ const fallback=()=>modal('<h2>'+p+'</h2><p>La voix khmère est indisponible sur cet appareil. Pour écouter « '+k+' », ouvrez Google Traduction puis touchez le haut-parleur du texte khmer.</p><p><a target="_blank" rel="noopener" href="https://translate.google.com/?sl=km&tl=fr&text='+encodeURIComponent(k)+'&op=translate">Ouvrir Google Traduction</a></p>')
+ const voice=synth?.getVoices().find(v=>/^km([-_]|$)/i.test(v.lang))
+ if(!voice)return fallback()
+ synth.cancel()
+ const u=new SpeechSynthesisUtterance(k)
+ u.voice=voice;u.lang=voice.lang;u.rate=.85
+ u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))fallback()}
+ synth.speak(u)
+}
+function guide(){modal('<h2>Lire la phonétique</h2><p>Ces repères français donnent une prononciation approximative. Les tirets séparent les syllabes.</p><p><b>ou</b> comme dans « roue »<br><b>aï</b> comme dans « ail »<br><b>gn</b> comme dans « montagne »<br><b>ng</b> comme à la fin de « parking »<br><b>eu</b> comme dans « peur »</p><p>Dans <b>kh, th, ph</b>, ajoutez un souffle après la consonne. Prononcez le p de <b>ph</b>. Dans <b>baat</b>, allongez le a puis fermez le t sans ajouter de voyelle.</p>')}
+$('label').insertAdjacentHTML('afterbegin',icon(12))
+$('#daily').innerHTML=icon(13)+'L’expression du jour'
+$('h1').textContent=words[day].v[0]
+$('#reading').innerHTML='<b>'+words[day].v[1]+'</b><span lang="km">'+words[day].v[2]+'</span>'
+menu.innerHTML=topics.map(t=>'<option>'+t+'</option>').join('')
+function choose(i){topic=i;input.value='';render()}
+menu.onchange=()=>choose(menu.selectedIndex)
+input.oninput=render
+function go(i){mode=i;input.value='';render();if(i===2)start(topic);scrollTo(0,0)}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’' ?-]/g,'')}
+function render(){
+ $('nav').innerHTML=['Apprendre','Favoris','Quiz'].map((n,i)=>'<button class="'+(mode===i?'on':'')+'" onclick="go('+i+')">'+icon(i)+n+'</button>').join('')
+ $('.hero').hidden=mode!==0;$('#book').hidden=mode===2;quiz.hidden=mode!==2
+ $('.actions').innerHTML=sound(day,true)+saveBtn(day)
+ $('.bar h2').textContent=mode?'Mes favoris':'Explorer par thème'
+ $('aside').innerHTML=topics.map((n,i)=>'<button class="'+(topic===i&&!input.value?'on':'')+'" onclick="choose('+i+')">'+icon(i+3)+n+'</button>').join('')
+ menu.selectedIndex=topic
+ $('.grid').style.display=mode?'block':''
+ $('aside').hidden=!!mode;menu.style.display=mode?'none':''
+ let q=norm(input.value),count=0,rows=''
+ words.forEach(({v:[f,p,k],t},i)=>{
+ if(mode&&!favs.has(k)||!mode&&!q&&t!==topic||q&&![f,p,k].some(s=>norm(s).includes(q)))return
+ count++;rows+='<article><strong>'+f+'</strong><div><b>'+p+'</b><span lang="km">'+k+'</span></div>'+sound(i)+saveBtn(i)+'</article>'
+ })
+ $('#list').innerHTML='<div class="line"><strong>'+(q?'Résultats':mode?'Sélection':topics[topic])+' <span> · '+count+'</span></strong><button onclick="guide()">'+icon(14)+'Guide phonétique</button></div>'+(rows||'<div class="center">'+(q?'Aucun résultat. Essayez un autre mot.':'Touchez le marque-page d’une expression pour la retrouver ici.')+'<button onclick="go(0)">Voir les thèmes</button></div>')
+}
+let pool,deck,step,score
+function shuffle(a){
+ a=[...a]
+ for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+ return a
+}
+function start(t){topic=t;pool=words.filter(w=>w.t===t);deck=shuffle(pool).slice(0,5);step=score=0;question()}
+function question(){
+ quiz.innerHTML='<select aria-label="Thème du quiz" onchange="start(this.selectedIndex)">'+menu.innerHTML+'</select>'
+ quiz.querySelector('select').selectedIndex=topic
+ if(step===5){quiz.insertAdjacentHTML('beforeend','<h1>'+score+' / 5</h1><button class="primary" onclick="start(topic)">Rejouer</button><button onclick="go(0)">Réviser le thème</button>');return}
+ let w=deck[step]
+ quiz.insertAdjacentHTML('beforeend','<p>Question '+(step+1)+' sur 5</p><h2>'+w.v[0]+'</h2><p>Comment le dire en khmer ?</p>')
+ for(const x of shuffle([w,...shuffle(pool.filter(y=>y!==w)).slice(0,3)])){
+ const b=document.createElement('button');b.textContent=x.v[1];quiz.append(b)
+ b.onclick=()=>{
+ const ok=x===w
+ if(ok)score++
+ quiz.querySelectorAll('button').forEach(el=>{el.disabled=true;if(el.textContent===w.v[1])el.className='good'})
+ if(!ok)b.className='bad'
+ quiz.insertAdjacentHTML('beforeend','<p role="status">'+(ok?'Bravo ! ':'Bonne réponse → ')+w.v[1]+' · <span lang="km">'+w.v[2]+'</span></p><button class="primary" onclick="step++;question()">'+(step===4?'Voir le résultat':'Continuer')+'</button>')
+ quiz.lastElementChild.focus()
+ }
+ }
+}
+render()
+</script></html>
