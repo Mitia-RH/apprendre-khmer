@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Sousdeï · Apprendre le khmer",
+  "short_name": "Sousdeï",
+  "lang": "fr",
+  "description": "Apprenez le khmer en français avec la phonétique et des quiz.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#b7472d",
+  "background_color": "#faf9f5",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
